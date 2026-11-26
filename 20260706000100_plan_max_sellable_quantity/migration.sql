@@ -1,0 +1,1 @@
+-- 鑷惀濂楅闄愰噺鍞崠锛氭柊澧炴渶澶у彲鍞唤鏁帮紙鍙┖=涓嶉檺閲忥紱浠呰嚜钀?platform_model_package 鎵ц锛屾棤闇€ backfill锛?ALTER TABLE "plans" ADD COLUMN "max_sellable_quantity" INTEGER;

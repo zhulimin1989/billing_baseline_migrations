@@ -1,0 +1,1 @@
+-- OFF_PEAK 鏃舵浠锋牸妗ｇ殑楂樺嘲绐楀彛锛坢e/time-based-pricing.md v13.4锛夈€?-- 浣庨灏忚〃鍔犲彲绌哄垪锛氬嵆鏃跺畬鎴愶紝鏃犻渶 NOT VALID/VALIDATE 涓ゆ锛汮SON 缁撴瀯鏍￠獙鍦ㄥ簲鐢ㄥ眰銆?ALTER TABLE "model_pricing_tiers" ADD COLUMN "band_schedule" JSONB;

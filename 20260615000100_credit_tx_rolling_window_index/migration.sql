@@ -1,0 +1,2 @@
+-- quota-v2 搂4.2: 婊氬姩绐楀彛閰嶉鑱氬悎 hot path 澶嶅悎绱㈠紩
+-- windowUsage 鎸?(subscription_id, type='CONSUME', created_at >= since) 鍋?SUM/COUNT锛?-- 閫愯姹?authorize 璋冪敤锛岄渶澶嶅悎绱㈠紩閬垮厤鍏ㄨ〃鎵弿銆傜函鍔犵储寮曪紝鍙嫭绔嬪洖婊氥€?CREATE INDEX "credit_transactions_subscription_id_type_created_at_idx" ON "credit_transactions"("subscription_id", "type", "created_at");
